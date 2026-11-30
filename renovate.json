@@ -1,0 +1,13 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended"],
+  "customManagers": [
+    {
+      "customType": "regex",
+      "description": "Reveal.js loaded from unpkg",
+      "managerFilePatterns": ["/\\.html$/"],
+      "matchStrings": ["unpkg\\.com/(?<depName>reveal\\.js)@(?<currentValue>[0-9][^/\"]*)/"],
+      "datasourceTemplate": "npm"
+    }
+  ]
+}
