@@ -28,7 +28,10 @@ with direct file access in Zen browser.
 [Renovate](https://docs.renovatebot.com) (`renovate.json`) opens pull
 requests when a new Reveal.js release is out, updating every unpkg URL in
 both HTML files together. There is no CI, so check both presentations
-locally before merging one.
+locally before merging one. Renovate changes only the version in each
+URL: a major release can also move files (6.0 moved the plugins from
+`plugin/<name>/<name>.js` to `dist/plugin/<name>.js`), so read its
+upgrade notes and fix the paths on the pull request's branch.
 
 ## Reveal.js Keyboard Shortcuts
 
